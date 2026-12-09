@@ -67,7 +67,7 @@
 ## Worker KO Reference Assets
 
 - Collection: `worker-host`; category: `agents`.
-- Approval: `candidate`; deployment: `source-only`; runtime: not applied.
+- Approval: `candidate`; deployment: `deployed`; runtime: not applied.
 - Usage notes: [Worker KO references](docs/worker-ko-assets.md).
 
 - `agents.dreamlabs-worker.character-sheets.dreamlabs-worker-3d-characterset-full.png`

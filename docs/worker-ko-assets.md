@@ -12,11 +12,11 @@ These are flattened raster originals, not editable design files, 3D models, anim
 
 ## Registration and use
 
-All three are `candidate`, `source-only`, and `runtime_applied: false`, grouped by `collection: worker-host` and `category: agents`. Registration does not approve production use. The full sheet and name card include contact details: review their accuracy and intended public use before publication or reuse. Follow [asset policy](asset-policy.md).
+All three are `candidate`, `deployed`, and `runtime_applied: false`, grouped by `collection: worker-host` and `category: agents`. Registration does not approve production use. The full sheet and name card include contact details: review their accuracy and intended use before reuse. Follow [asset policy](asset-policy.md).
 
-Original dimensions, file size and SHA-256 checksums are recorded in the manifest. Originals are preserved byte-for-byte.
+Original dimensions, file size and SHA-256 checksums are recorded in the manifest. Originals are preserved byte-for-byte. Public HTTPS responses and SHA-256 checksums for all three files were verified on 2026-12-09.
 
-## Target URLs (available only after deployment)
+## Published URLs
 
 - Worker KO full character reference sheet: https://assets.dreamlabs.co.kr/agents/dreamlabs-worker/character-sheets/dreamlabs-worker-3d-characterset-full.png
 - Worker KO turnaround reference sheet: https://assets.dreamlabs.co.kr/agents/dreamlabs-worker/character-sheets/dreamlabs-worker-3d-characterset.png

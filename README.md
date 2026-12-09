@@ -53,4 +53,4 @@ It follows the broad structure of `com-wcamper-assets-static` so DreamLabs sites
 
 ## Worker KO References
 
-Three original character-sheet and name-card images are registered under `agents/dreamlabs-worker/` in the `worker-host` collection. See [analysis and usage notes](docs/worker-ko-assets.md). These additions remain candidate, source-only assets until publication is verified.
+Three original character-sheet and name-card images are registered under `agents/dreamlabs-worker/` in the `worker-host` collection. See [analysis and usage notes](docs/worker-ko-assets.md). These additions are deployed for review and remain candidate assets; publication does not approve production use.
