@@ -20,6 +20,9 @@
 | `normalized_from` | Copy, resize, rename, or generation detail. |
 | `dimensions` | Pixel size when applicable. |
 | `placeholder_only` | `true` only for non-runtime placeholder records. Runtime-safe files should use `false`. |
+| `title` | Optional human-readable asset title. |
+| `size_bytes` | Original file size in bytes when recorded. |
+| `sha256` | SHA-256 checksum of the exact registered file bytes when recorded. |
 | `notes` | Review and verification notes. |
 
 ## Public Boundary

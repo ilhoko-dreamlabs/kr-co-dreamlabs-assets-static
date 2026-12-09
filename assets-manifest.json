@@ -1,7 +1,7 @@
 {
   "schema": "dreamlabs-assets-manifest-v0.1",
-  "generated": "2026-08-20",
-  "version": "0.1.2",
+  "generated": "2026-12-09",
+  "version": "0.1.3",
   "planned_host": "assets.dreamlabs.co.kr",
   "status": "candidate",
   "catalog_status": "candidate-inspection",
@@ -13,7 +13,8 @@
   "source_scope": [
     "public-safe DreamLabs brand and product asset candidates",
     "operator-designated official worker agent asset",
-    "generated Worker Host sub-brand review candidates"
+    "generated Worker Host sub-brand review candidates",
+    "operator-provided Worker KO character and name-card references"
   ],
   "authority_note": "Candidate/current working registry only; not promoted, canonical, approved baseline, or runtime-applied.",
   "excluded_scope": [
@@ -1673,6 +1674,96 @@
         "worker-host"
       ],
       "normalized_from": "generated Worker Host JSON design tokens"
+    },
+    {
+      "id": "agents.dreamlabs-worker.character-sheets.dreamlabs-worker-3d-characterset-full.png",
+      "category": "agents",
+      "status": "candidate",
+      "approval_status": "candidate",
+      "deployment_status": "source-only",
+      "runtime_applied": false,
+      "collection": "worker-host",
+      "version": "0.1.3-candidate",
+      "format": "png",
+      "path": "/agents/dreamlabs-worker/character-sheets/dreamlabs-worker-3d-characterset-full.png",
+      "usage": [
+        "worker-host",
+        "worker-ko",
+        "reference",
+        "character-sheets"
+      ],
+      "owner": "dreamlabs",
+      "source_type": "operator-provided",
+      "normalized_from": "Unmodified original attachment copy",
+      "placeholder_only": false,
+      "title": "Worker KO full character reference sheet",
+      "notes": "Turnaround, expressions, lip-sync, poses, palette and hero renders. Contains contact details. The pictured ZIP archive and separate models/poses were not supplied. Candidate reference; production approval and runtime adoption are tracked separately.",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "size_bytes": 1822314,
+      "sha256": "b6ae967c187c43fb7aea19bca8bf66840b043442a8b1d24248edbf2a8c8d5a8b"
+    },
+    {
+      "id": "agents.dreamlabs-worker.character-sheets.dreamlabs-worker-3d-characterset.png",
+      "category": "agents",
+      "status": "candidate",
+      "approval_status": "candidate",
+      "deployment_status": "source-only",
+      "runtime_applied": false,
+      "collection": "worker-host",
+      "version": "0.1.3-candidate",
+      "format": "png",
+      "path": "/agents/dreamlabs-worker/character-sheets/dreamlabs-worker-3d-characterset.png",
+      "usage": [
+        "worker-host",
+        "worker-ko",
+        "reference",
+        "character-sheets"
+      ],
+      "owner": "dreamlabs",
+      "source_type": "operator-provided",
+      "normalized_from": "Unmodified original attachment copy",
+      "placeholder_only": false,
+      "title": "Worker KO turnaround reference sheet",
+      "notes": "Five-view character reference with palette and material descriptions. Flattened raster reference, not a 3D model or transparent sprite. Candidate reference; production approval and runtime adoption are tracked separately.",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "size_bytes": 1507473,
+      "sha256": "3e03eff258d1ec38242975b75037e49b07e0b361a59afa5bc16670a62e40861d"
+    },
+    {
+      "id": "agents.dreamlabs-worker.name-cards.worker.name.card.jpg",
+      "category": "agents",
+      "status": "candidate",
+      "approval_status": "candidate",
+      "deployment_status": "source-only",
+      "runtime_applied": false,
+      "collection": "worker-host",
+      "version": "0.1.3-candidate",
+      "format": "jpg",
+      "path": "/agents/dreamlabs-worker/name-cards/worker.name.card.jpg",
+      "usage": [
+        "worker-host",
+        "worker-ko",
+        "reference",
+        "name-cards"
+      ],
+      "owner": "dreamlabs",
+      "source_type": "operator-provided",
+      "normalized_from": "Unmodified original attachment copy",
+      "placeholder_only": false,
+      "title": "Worker KO name card",
+      "notes": "Flattened name card reference containing contact details; verify contact accuracy before reuse. Not an editable or print-ready template. Candidate reference; production approval and runtime adoption are tracked separately.",
+      "dimensions": {
+        "width": 1676,
+        "height": 939
+      },
+      "size_bytes": 218207,
+      "sha256": "fd4da337a8ed40eb8e988c8ab4e71e1974712033512a04c81ecc24bdba66fac7"
     }
   ]
 }

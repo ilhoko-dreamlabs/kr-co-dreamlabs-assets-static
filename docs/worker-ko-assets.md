@@ -1,0 +1,23 @@
+# Worker KO reference assets
+
+## Visual analysis and intended use
+
+Worker KO is a rounded white and graphite robot with a yellow bulb and yellow accents, presented as an AI Marketing Agent. The sheets depict a friendly character with front, three-quarter, side and back views. This is a character identity within the Worker collection, separate from the ink/cyan/teal Worker Host interface identity. Existing interface tokens remain unchanged.
+
+- Full character sheet: turnaround, expressions, mouth shapes, poses, hero renders, palette and material references. Suitable for character/art direction review.
+- Turnaround sheet: five views with palette and material descriptions. Suitable for consistent character reference.
+- Name card: Worker KO identity and contact layout. Suitable for collateral review.
+
+These are flattened raster originals, not editable design files, 3D models, animation frames, transparent cutouts or print-ready artwork. No crops, recoloring or derivatives were created. The ZIP and separate assets pictured in the full sheet are not included. Dates and version labels printed in the artwork describe the artwork, not catalog approval or release dates.
+
+## Registration and use
+
+All three are `candidate`, `source-only`, and `runtime_applied: false`, grouped by `collection: worker-host` and `category: agents`. Registration does not approve production use. The full sheet and name card include contact details: review their accuracy and intended public use before publication or reuse. Follow [asset policy](asset-policy.md).
+
+Original dimensions, file size and SHA-256 checksums are recorded in the manifest. Originals are preserved byte-for-byte.
+
+## Target URLs (available only after deployment)
+
+- Worker KO full character reference sheet: https://assets.dreamlabs.co.kr/agents/dreamlabs-worker/character-sheets/dreamlabs-worker-3d-characterset-full.png
+- Worker KO turnaround reference sheet: https://assets.dreamlabs.co.kr/agents/dreamlabs-worker/character-sheets/dreamlabs-worker-3d-characterset.png
+- Worker KO name card: https://assets.dreamlabs.co.kr/agents/dreamlabs-worker/name-cards/worker.name.card.jpg

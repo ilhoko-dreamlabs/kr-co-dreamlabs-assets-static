@@ -200,6 +200,12 @@ function renderWorkerHost(assets) {
     return assetCard(asset, { title, description, previewClass });
   }).join('');
 
+  const references = assets.filter((asset) => asset.collection === 'worker-host' && asset.category === 'agents');
+  document.getElementById('worker-character-grid').innerHTML = references.map((asset) => assetCard(asset, {
+    title: asset.title || asset.id,
+    description: asset.notes
+  })).join('');
+
   const refs = [
     ['Inspection page', '/brand/worker-host/index.html'],
     ['Color logo', '/brand/worker-host/logos/worker-host-logo.svg'],

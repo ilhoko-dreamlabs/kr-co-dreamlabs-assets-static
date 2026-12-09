@@ -12,8 +12,8 @@
 
 ## Candidate Baseline
 
-- version: `0.1.2`
-- generated date: `2026-08-20`
+- version: `0.1.3`
+- generated date: `2026-12-09`
 - status: `candidate`
 - planned host: `assets.dreamlabs.co.kr`
 - source scope: approved local DreamLabs operating folders and operator-provided official worker agent attachment
@@ -63,3 +63,13 @@
 - design tokens: `/css/worker-host-tokens.css`, `/css/worker-host-tokens.json`
 - status: `candidate`
 - note: Generated for review as a DreamLabs Worker sub-brand; not canonical or runtime-applied until review and deployment evidence exists.
+
+## Worker KO Reference Assets
+
+- Collection: `worker-host`; category: `agents`.
+- Approval: `candidate`; deployment: `source-only`; runtime: not applied.
+- Usage notes: [Worker KO references](docs/worker-ko-assets.md).
+
+- `agents.dreamlabs-worker.character-sheets.dreamlabs-worker-3d-characterset-full.png`
+- `agents.dreamlabs-worker.character-sheets.dreamlabs-worker-3d-characterset.png`
+- `agents.dreamlabs-worker.name-cards.worker.name.card.jpg`
