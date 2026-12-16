@@ -1,0 +1,15 @@
+{
+  "schema": "worker-gw.public-assets.v1",
+  "product_name": "Worker-GW",
+  "assets": [
+    {
+      "id": "worker.character.reference",
+      "version": "v1",
+      "url": "https://assets.dreamlabs.co.kr/agents/dreamlabs-worker/reference/dreamlabs-worker-reference-v1.png",
+      "mime_type": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "3c97521620eaca5548415771f49747e232cbc9e06dd73f64496d07b1ee2d2543"
+    }
+  ]
+}

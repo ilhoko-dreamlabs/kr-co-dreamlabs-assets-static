@@ -1764,6 +1764,36 @@
       },
       "size_bytes": 218207,
       "sha256": "fd4da337a8ed40eb8e988c8ab4e71e1974712033512a04c81ecc24bdba66fac7"
+    },
+    {
+      "id": "worker.character.reference",
+      "category": "agents",
+      "status": "approved",
+      "approval_status": "approved",
+      "deployment_status": "deployed",
+      "runtime_applied": false,
+      "collection": "dreamlabs-worker-agent",
+      "version": "v1",
+      "format": "png",
+      "path": "/agents/dreamlabs-worker/reference/dreamlabs-worker-reference-v1.png",
+      "usage": [
+        "worker-gw",
+        "worker-agent",
+        "character-reference",
+        "representative-image",
+        "official"
+      ],
+      "owner": "dreamlabs",
+      "source_type": "operator-provided",
+      "normalized_from": "Byte-identical copy of approved public asset agents.dreamlabs-worker.icon.dreamlabs-bot-icon.png",
+      "placeholder_only": false,
+      "notes": "Approved DreamLabs worker agent representative image, exposed for Worker-GW image reference use. Not a Worker-GW logo or the candidate Worker KO 3D character sheets. Preserve this version URL; publish revisions under a new versioned filename.",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "sha256": "3c97521620eaca5548415771f49747e232cbc9e06dd73f64496d07b1ee2d2543",
+      "size_bytes": 294801
     }
   ]
 }
