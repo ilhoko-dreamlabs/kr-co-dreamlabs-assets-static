@@ -115,6 +115,7 @@ function renderHome(manifest, assets) {
   document.getElementById('home-categories').innerHTML = [
     ['brand', 'category', './brand/index.html', 'logo · symbol · favicon · app icon'],
     ['worker-host', 'collection', './brand/worker-host/index.html', 'sub-brand logo · favicon · app icon · tokens'],
+    ['hr', 'collection', './icons/hr/index.html', '96 role icons · A / B / C · PDF index'],
     ['agents', 'category', './assets-index.md', 'worker agent · persona assets'],
     ['product-logos', 'category', './product-logos/index.html', '2024 product set · legacy product set'],
     ['footer', 'category', './footer/index.html', 'attribution logos'],

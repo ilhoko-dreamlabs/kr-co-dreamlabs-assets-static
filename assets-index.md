@@ -73,3 +73,10 @@
 - `agents.dreamlabs-worker.character-sheets.dreamlabs-worker-3d-characterset-full.png`
 - `agents.dreamlabs-worker.character-sheets.dreamlabs-worker-3d-characterset.png`
 - `agents.dreamlabs-worker.name-cards.worker.name.card.jpg`
+
+## HR / WorkerOps Icons
+
+- [HR catalog](icons/hr/index.html): A-line, B-duotone, C-matte; 32 icons per style.
+- [Versioned manifest](icons/hr/v1.0.0/manifest.json): preserves the 96 supplied asset IDs.
+- [Usage and limitations](docs/hr-assets.md).
+- 96 unmodified transparent PNGs and one original PDF; candidate / source-only / runtime not applied.
