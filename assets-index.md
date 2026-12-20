@@ -79,4 +79,4 @@
 - [HR catalog](icons/hr/index.html): A-line, B-duotone, C-matte; 32 icons per style.
 - [Versioned manifest](icons/hr/v1.0.0/manifest.json): preserves the 96 supplied asset IDs.
 - [Usage and limitations](docs/hr-assets.md).
-- 96 unmodified transparent PNGs and one original PDF; candidate / source-only / runtime not applied.
+- 96 unmodified transparent PNGs and one original PDF; candidate / deployed / runtime not applied.

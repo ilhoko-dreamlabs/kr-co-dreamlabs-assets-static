@@ -22,7 +22,7 @@
         const open = document.createElement('a'); open.href = img.src; open.textContent = '원본 열기';
         const download = document.createElement('a'); download.href = img.src; download.download = `${a.id}-v1.0.0.png`; download.textContent = '다운로드';
         const copy = document.createElement('button'); copy.type = 'button'; copy.textContent = '공개 URL 복사';
-        copy.onclick = async () => { try { await navigator.clipboard.writeText(a.url); status.textContent = '배포 예정 URL을 복사했습니다. 공개 배포 상태를 확인 후 사용하세요.'; } catch { status.textContent = a.url; } };
+        copy.onclick = async () => { try { await navigator.clipboard.writeText(a.url); status.textContent = '공개 URL을 복사했습니다.'; } catch { status.textContent = a.url; } };
         card.append(title, img, id, document.createElement('br'), open, download, copy); cards.append(card);
       }
     }
