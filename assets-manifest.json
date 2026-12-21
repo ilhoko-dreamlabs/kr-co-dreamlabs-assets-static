@@ -14,7 +14,8 @@
     "public-safe DreamLabs brand and product asset candidates",
     "operator-designated official worker agent asset",
     "generated Worker Host sub-brand review candidates",
-    "operator-provided Worker KO character and name-card references"
+    "operator-provided Worker KO character and name-card references",
+    "Worker KO cover backgrounds for WorkerOps proposals"
   ],
   "authority_note": "Candidate/current working registry only; not promoted, canonical, approved baseline, or runtime-applied.",
   "excluded_scope": [
@@ -1764,6 +1765,68 @@
       },
       "size_bytes": 218207,
       "sha256": "fd4da337a8ed40eb8e988c8ab4e71e1974712033512a04c81ecc24bdba66fac7"
+    },
+    {
+      "id": "agents.dreamlabs-worker.proposal-covers.worker-ko-standard-dark-navy.png",
+      "category": "agents",
+      "status": "candidate",
+      "approval_status": "candidate",
+      "deployment_status": "deployed",
+      "runtime_applied": false,
+      "collection": "worker-host",
+      "version": "0.1.3-candidate",
+      "format": "png",
+      "path": "/agents/dreamlabs-worker/proposal-covers/worker-ko-standard-dark-navy.png",
+      "usage": [
+        "worker-host",
+        "worker-ko",
+        "workerops",
+        "proposal-covers",
+        "standard"
+      ],
+      "owner": "dreamlabs",
+      "source_type": "generated",
+      "normalized_from": "Original PNG used in the WorkerOps B v1.8 presentation",
+      "placeholder_only": false,
+      "title": "표준 제안서 · Dark Navy",
+      "notes": "Worker KO가 담당자에게 보고서를 건네는 장면입니다. 왼쪽에 흰색 제목을 배치하세요.",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "size_bytes": 1714913,
+      "sha256": "812059d6e7fd80b3c30e4563c6e8ff9231037cd485465bcc70d1a962052a609b"
+    },
+    {
+      "id": "agents.dreamlabs-worker.proposal-covers.worker-ko-summary-light-ivory.png",
+      "category": "agents",
+      "status": "candidate",
+      "approval_status": "candidate",
+      "deployment_status": "deployed",
+      "runtime_applied": false,
+      "collection": "worker-host",
+      "version": "0.1.3-candidate",
+      "format": "png",
+      "path": "/agents/dreamlabs-worker/proposal-covers/worker-ko-summary-light-ivory.png",
+      "usage": [
+        "worker-host",
+        "worker-ko",
+        "workerops",
+        "proposal-covers",
+        "summary"
+      ],
+      "owner": "dreamlabs",
+      "source_type": "generated",
+      "normalized_from": "Original PNG used in the WorkerOps B v1.8 presentation",
+      "placeholder_only": false,
+      "title": "제안 요약본 · Light Ivory",
+      "notes": "담당자와 Worker KO가 보고서를 검토하는 장면입니다. 왼쪽에 짙은 남색 제목을 배치하세요.",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "size_bytes": 1850137,
+      "sha256": "41fe8a8f7a1ae3bde6fc015b4ecdefe61ad670fa615397eadbc01cdc98aa3a6c"
     },
     {
       "id": "worker.character.reference",

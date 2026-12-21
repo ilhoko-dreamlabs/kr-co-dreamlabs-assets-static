@@ -66,6 +66,7 @@ function assetCard(asset, options = {}) {
       <div class="preview ${previewClass}">
         <img src="${assetUrl(asset.path)}" alt="${title}">
       </div>
+      ${options.download ? `<a href="${assetUrl(asset.path)}" download aria-label="${title} PNG 원본 다운로드">PNG 원본 다운로드 · ${asset.dimensions.width} × ${asset.dimensions.height} px</a>` : ''}
       <div class="meta">
         <div class="mono">id: ${asset.id}</div>
         <div class="mono">path: ${asset.path}</div>
@@ -202,10 +203,16 @@ function renderWorkerHost(assets) {
   }).join('');
 
   const references = assets.filter((asset) => asset.collection === 'worker-host' && asset.category === 'agents');
-  document.getElementById('worker-character-grid').innerHTML = references.map((asset) => assetCard(asset, {
+  const coverGrid = document.getElementById('worker-cover-grid');
+  const isCover = (asset) => asset.usage?.includes('proposal-covers');
+  const renderReference = (asset) => assetCard(asset, {
     title: asset.title || asset.id,
-    description: asset.notes
-  })).join('');
+    description: asset.notes,
+    download: isCover(asset)
+  });
+  const sheets = coverGrid ? references.filter((asset) => !isCover(asset)) : references;
+  document.getElementById('worker-character-grid').innerHTML = sheets.map(renderReference).join('');
+  if (coverGrid) coverGrid.innerHTML = references.filter(isCover).map(renderReference).join('');
 
   const refs = [
     ['Inspection page', '/brand/worker-host/index.html'],
