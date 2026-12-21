@@ -9,25 +9,27 @@
   <script src="../inspection.js" defer></script>
 </head>
 <body data-page="footer">
+  <!-- site-header:start -->
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
   <header class="site-header">
     <div class="wrap header-bar">
-      <a class="brand-lockup" href="../index.html">
-        <img data-asset="/brand/dreamlabs/logos/dreamlabs-symbol-color.png" src="../brand/dreamlabs/logos/dreamlabs-symbol-color.png" alt="">
-        <div>
-          <strong>Footer inspection</strong>
-          <span>attribution logo candidates</span>
-        </div>
+      <a class="brand-lockup" href="../index.html" aria-label="DreamLabs Assets 홈">
+        <img src="../brand/dreamlabs/logos/dreamlabs-symbol-color.png" width="40" height="40" alt="">
+        <div><strong>DreamLabs Assets</strong><span>브랜드와 제품을 위한 에셋 라이브러리</span></div>
       </a>
-      <nav class="top-nav" aria-label="inspection navigation">
-        <a href="../index.html">home</a>
-        <a href="../brand/index.html">brand</a>
-        <a href="../product-logos/index.html">products</a>
-        <a href="./index.html">footer</a>
+      <nav class="top-nav" aria-label="에셋 카테고리">
+        <a href="../index.html">전체 에셋</a>
+        <a href="../brand/index.html">브랜드</a>
+        <a href="../brand/worker-host/index.html">Worker</a>
+        <a href="../icons/hr/index.html">HR 에셋</a>
+        <a href="../product-logos/index.html">제품 로고</a>
+        <a href="../footer/index.html" aria-current="page">푸터</a>
       </nav>
     </div>
   </header>
+  <!-- site-header:end -->
 
-  <main class="wrap">
+  <main class="wrap" id="main-content" tabindex="-1">
     <section class="page-title">
       <span class="eyebrow">footer assets</span>
       <h1>DreamLabs footer candidates</h1>
@@ -36,12 +38,26 @@
 
     <section class="section">
       <div id="page-error"></div>
+      <div class="section-heading"><h2>배경별 미리보기</h2></div>
       <div id="footer-surface-preview" class="surface-row"></div>
     </section>
 
     <section class="section">
+      <div class="section-heading"><h2>푸터 에셋</h2></div>
       <div id="footer-asset-grid" class="grid grid-2"></div>
     </section>
   </main>
+  <!-- site-footer:start -->
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <div><strong>DreamLabs Assets</strong><p>공개 배포와 사용 승인은 별도입니다. 자산별 승인 상태를 확인하세요.</p></div>
+      <nav aria-label="에셋 이용 안내">
+        <a href="../docs/asset-usage.md">사용 안내</a>
+        <a href="../docs/asset-policy.md">사용 정책</a>
+        <a href="../assets-manifest.json">Manifest JSON</a>
+      </nav>
+    </div>
+  </footer>
+  <!-- site-footer:end -->
 </body>
 </html>

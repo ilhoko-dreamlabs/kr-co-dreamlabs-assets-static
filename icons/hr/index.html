@@ -1,2 +1,71 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DreamLabs HR Assets</title><link rel="stylesheet" href="../../styles.css"><style>main{max-width:1200px;margin:auto;padding:24px}.filters{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}label{display:grid;gap:6px}input,select,button{font:inherit;padding:10px}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{min-width:0}.card img{display:block;width:192px;height:192px;max-width:100%;object-fit:contain;background:#f5f6f8}.card code{overflow-wrap:anywhere}.card a{display:inline-block;margin:10px 12px 0 0}:focus-visible{outline:3px solid #087e8b;outline-offset:3px}</style><script src="catalog.js" defer></script></head><body><main><nav><a href="../../index.html">전체 에셋</a> · <a href="../../docs/hr-assets.md">사용 안내</a> · <a href="v1.0.0/manifest.json">JSON</a> · <a href="v1.0.0/hr-icon-index-v1.0.pdf">PDF 인덱스</a></nav><h1>DreamLabs HR Assets</h1><p>A-line · B-duotone · C-matte / 각 32종 / 192×192 투명 PNG</p><p>제안서의 기준 스타일은 B-duotone입니다. 기능·역할 아이콘이며 제3자 공식 로고나 운영 상태를 나타내지 않습니다.</p><p>Candidate · deployed · runtime not applied</p><div class="filters"><label>스타일<select id="style"><option value="">전체</option value="A">A-line</option><option value="B" selected>B-duotone</option><option value="C">C-matte</option></select></label><label>분류<select id="group"><option value="">전체</option><option>Human</option><option>Worker</option><option>System</option></select></label><label>검색<input id="query" type="search" placeholder="이름, ID, 검수 번호"></label></div><p id="status" role="status">불러오는 중…</p><div id="cards"></div></main></body></html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HR 에셋 | DreamLabs Assets</title>
+  <meta name="description" content="DreamLabs HR 역할 아이콘. A-line, B-duotone, C-matte 스타일별 검색과 다운로드.">
+  <link rel="icon" href="../../brand/dreamlabs/favicon/favicon.ico">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="catalog.js" defer></script>
+</head>
+<body data-page="hr">
+  <!-- site-header:start -->
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand-lockup" href="../../index.html" aria-label="DreamLabs Assets 홈">
+        <img src="../../brand/dreamlabs/logos/dreamlabs-symbol-color.png" width="40" height="40" alt="">
+        <div><strong>DreamLabs Assets</strong><span>브랜드와 제품을 위한 에셋 라이브러리</span></div>
+      </a>
+      <nav class="top-nav" aria-label="에셋 카테고리">
+        <a href="../../index.html">전체 에셋</a>
+        <a href="../../brand/index.html">브랜드</a>
+        <a href="../../brand/worker-host/index.html">Worker</a>
+        <a href="../../icons/hr/index.html" aria-current="page">HR 에셋</a>
+        <a href="../../product-logos/index.html">제품 로고</a>
+        <a href="../../footer/index.html">푸터</a>
+      </nav>
+    </div>
+  </header>
+  <!-- site-header:end -->
+  <main class="wrap" id="main-content" tabindex="-1">
+    <section class="page-title">
+      <span class="eyebrow">HR collection</span>
+      <h1>HR 에셋</h1>
+      <p class="lead">사람, Worker, 시스템의 역할을 표현하는 96개 아이콘. 제안서와 서비스 화면에 맞는 스타일을 찾아보세요.</p>
+      <div class="chip-row"><span class="chip">192 × 192 · 투명 PNG</span><span class="chip">Candidate · deployed</span><span class="chip">Runtime not applied</span></div>
+      <p class="meta">기준 스타일은 B-duotone입니다. 제3자 공식 로고나 운영 상태를 나타내지 않습니다.</p>
+      <div class="card-actions">
+        <a class="button" href="v1.0.0/hr-icon-index-v1.0.pdf" download>PDF 인덱스 다운로드</a>
+        <a class="button button--secondary" href="../../docs/hr-assets.md">HR 사용 안내</a>
+        <a class="button button--secondary" href="v1.0.0/manifest.json">HR JSON</a>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="catalog-heading">
+      <div class="section-heading"><h2 id="catalog-heading">아이콘 탐색</h2><p>각 스타일 32종 · Human / Worker / System</p></div>
+      <div class="filters surface" role="search" aria-label="HR 아이콘 검색">
+        <label>스타일<select id="style"><option value="">전체 스타일</option><option value="A">A-line</option><option value="B" selected>B-duotone</option><option value="C">C-matte</option></select></label>
+        <label>분류<select id="group"><option value="">전체 분류</option><option>Human</option><option>Worker</option><option>System</option></select></label>
+        <label class="filter-query">검색<input id="query" type="search" placeholder="이름, ID, 검수 번호" autocomplete="off"></label>
+        <button class="button button--secondary" id="reset-filters" type="button">필터 초기화</button>
+      </div>
+      <p id="status" class="catalog-status" role="status" aria-live="polite">불러오는 중…</p>
+      <div id="cards" class="grid hr-grid" aria-busy="true"></div>
+      <noscript><p class="notice">아이콘 검색에는 JavaScript가 필요합니다. 위의 PDF 인덱스 또는 HR JSON에서 전체 에셋을 확인할 수 있습니다.</p></noscript>
+    </section>
+  </main>
+  <!-- site-footer:start -->
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <div><strong>DreamLabs Assets</strong><p>공개 배포와 사용 승인은 별도입니다. 자산별 승인 상태를 확인하세요.</p></div>
+      <nav aria-label="에셋 이용 안내">
+        <a href="../../docs/asset-usage.md">사용 안내</a>
+        <a href="../../docs/asset-policy.md">사용 정책</a>
+        <a href="../../assets-manifest.json">Manifest JSON</a>
+      </nav>
+    </div>
+  </footer>
+  <!-- site-footer:end -->
+</body>
+</html>

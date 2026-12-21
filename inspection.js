@@ -58,7 +58,7 @@ function assetCard(asset, options = {}) {
   return `
     <article class="card ${options.cardClass || ''}">
       <div class="chip-row">
-        <span class="badge ${badgeClass(asset)}">${asset.status}</span>
+        <span class="badge ${badgeClass(asset)}">${asset.approval_status || asset.status}</span>
         <span class="mono">${asset.format}</span>
       </div>
       <h3>${title}</h3>
@@ -66,7 +66,7 @@ function assetCard(asset, options = {}) {
       <div class="preview ${previewClass}">
         <img src="${assetUrl(asset.path)}" alt="${title}">
       </div>
-      ${options.download ? `<a href="${assetUrl(asset.path)}" download aria-label="${title} PNG 원본 다운로드">PNG 원본 다운로드 · ${asset.dimensions.width} × ${asset.dimensions.height} px</a>` : ''}
+      ${options.download ? `<a class="button button--secondary" href="${assetUrl(asset.path)}" download aria-label="${title} PNG 원본 다운로드">PNG 원본 다운로드 · ${asset.dimensions.width} × ${asset.dimensions.height} px</a>` : ''}
       <div class="meta">
         <div class="mono">id: ${asset.id}</div>
         <div class="mono">path: ${asset.path}</div>
@@ -82,7 +82,7 @@ function fileCard(asset, title, description) {
   return `
     <article class="card">
       <div class="chip-row">
-        <span class="badge ${badgeClass(asset)}">${asset.status}</span>
+        <span class="badge ${badgeClass(asset)}">${asset.approval_status || asset.status}</span>
         <span class="mono">${asset.format}</span>
       </div>
       <h3>${title}</h3>

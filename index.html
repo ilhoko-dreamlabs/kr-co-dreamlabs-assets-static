@@ -3,39 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>assets.dreamlabs.co.kr | DreamLabs Asset Pack 0.1 Candidate</title>
+  <title>DreamLabs Assets | 에셋 라이브러리</title>
   <meta name="description" content="DreamLabs public-safe brand and product asset candidate inspection catalog">
   <link rel="icon" href="./brand/dreamlabs/favicon/favicon.ico">
   <link rel="stylesheet" href="./styles.css">
   <script src="./inspection.js" defer></script>
 </head>
 <body data-page="home">
+  <!-- site-header:start -->
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
   <header class="site-header">
     <div class="wrap header-bar">
-      <a class="brand-lockup" href="./index.html">
-        <img data-asset="/brand/dreamlabs/logos/dreamlabs-symbol-color.png" src="./brand/dreamlabs/logos/dreamlabs-symbol-color.png" alt="">
-        <div>
-          <strong>assets.dreamlabs.co.kr</strong>
-          <span>DreamLabs asset candidate inspection</span>
-        </div>
+      <a class="brand-lockup" href="./index.html" aria-label="DreamLabs Assets 홈">
+        <img src="./brand/dreamlabs/logos/dreamlabs-symbol-color.png" width="40" height="40" alt="">
+        <div><strong>DreamLabs Assets</strong><span>브랜드와 제품을 위한 에셋 라이브러리</span></div>
       </a>
-      <nav class="top-nav" aria-label="inspection navigation">
-        <a href="./index.html">home</a>
-        <a href="./brand/index.html">brand</a>
-        <a href="./brand/worker-host/index.html">worker</a>
-        <a href="./icons/hr/index.html">HR assets</a>
-        <a href="./product-logos/index.html">products</a>
-        <a href="./footer/index.html">footer</a>
+      <nav class="top-nav" aria-label="에셋 카테고리">
+        <a href="./index.html" aria-current="page">전체 에셋</a>
+        <a href="./brand/index.html">브랜드</a>
+        <a href="./brand/worker-host/index.html">Worker</a>
+        <a href="./icons/hr/index.html">HR 에셋</a>
+        <a href="./product-logos/index.html">제품 로고</a>
+        <a href="./footer/index.html">푸터</a>
       </nav>
     </div>
   </header>
+  <!-- site-header:end -->
 
-  <main class="wrap">
+  <main class="wrap" id="main-content" tabindex="-1">
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">candidate baseline</span>
-        <h1>DreamLabs Asset Pack 0.1 Candidate</h1>
-        <p class="lead">DreamLabs 외부 사이트군에서 공통으로 사용할 로고와 제품 로고, Worker Host 서브브랜드 후보 자산을 한 곳에서 검수하는 정적 카탈로그입니다.</p>
+        <span class="eyebrow">Asset library</span>
+        <h1>DreamLabs 에셋 라이브러리</h1>
+        <p class="lead">브랜드 로고부터 Worker 캐릭터, HR 아이콘까지. 필요한 에셋을 찾고 원본과 승인 상태를 한 곳에서 확인하세요.</p>
         <div class="chip-row">
           <span class="chip">public-safe subset</span>
           <span class="chip">GitHub static ready</span>
@@ -69,5 +69,17 @@
       <div id="home-featured" class="grid grid-2"></div>
     </section>
   </main>
+  <!-- site-footer:start -->
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <div><strong>DreamLabs Assets</strong><p>공개 배포와 사용 승인은 별도입니다. 자산별 승인 상태를 확인하세요.</p></div>
+      <nav aria-label="에셋 이용 안내">
+        <a href="./docs/asset-usage.md">사용 안내</a>
+        <a href="./docs/asset-policy.md">사용 정책</a>
+        <a href="./assets-manifest.json">Manifest JSON</a>
+      </nav>
+    </div>
+  </footer>
+  <!-- site-footer:end -->
 </body>
 </html>

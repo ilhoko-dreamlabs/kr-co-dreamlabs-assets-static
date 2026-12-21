@@ -9,26 +9,27 @@
   <script src="../../inspection.js?v=worker-ko-covers-1" defer></script>
 </head>
 <body data-page="worker-host">
-  <header class="site-header site-header--worker">
+  <!-- site-header:start -->
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+  <header class="site-header">
     <div class="wrap header-bar">
-      <a class="brand-lockup" href="../../index.html">
-        <img data-asset="/brand/worker-host/logos/worker-host-symbol.svg" src="./logos/worker-host-symbol.svg" alt="">
-        <div>
-          <strong>Worker Host</strong>
-          <span>DreamLabs sub-brand inspection</span>
-        </div>
+      <a class="brand-lockup" href="../../index.html" aria-label="DreamLabs Assets 홈">
+        <img src="../../brand/dreamlabs/logos/dreamlabs-symbol-color.png" width="40" height="40" alt="">
+        <div><strong>DreamLabs Assets</strong><span>브랜드와 제품을 위한 에셋 라이브러리</span></div>
       </a>
-      <nav class="top-nav" aria-label="inspection navigation">
-        <a href="../../index.html">home</a>
-        <a href="../index.html">brand</a>
-        <a href="./index.html">worker</a>
-        <a href="../../product-logos/index.html">products</a>
-        <a href="../../footer/index.html">footer</a>
+      <nav class="top-nav" aria-label="에셋 카테고리">
+        <a href="../../index.html">전체 에셋</a>
+        <a href="../../brand/index.html">브랜드</a>
+        <a href="../../brand/worker-host/index.html" aria-current="page">Worker</a>
+        <a href="../../icons/hr/index.html">HR 에셋</a>
+        <a href="../../product-logos/index.html">제품 로고</a>
+        <a href="../../footer/index.html">푸터</a>
       </nav>
     </div>
   </header>
+  <!-- site-header:end -->
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="worker-hero">
       <div class="wrap worker-hero__inner">
         <div class="worker-hero__copy">
@@ -48,7 +49,8 @@
     <div class="wrap">
       <section class="section">
         <div id="page-error"></div>
-        <div id="worker-host-featured-grid" class="grid grid-2"></div>
+        <div class="section-heading"><h2>Worker Host 에셋</h2></div>
+      <div id="worker-host-featured-grid" class="grid grid-2"></div>
       </section>
 
       <section class="section">
@@ -77,5 +79,17 @@
       </section>
     </div>
   </main>
+  <!-- site-footer:start -->
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <div><strong>DreamLabs Assets</strong><p>공개 배포와 사용 승인은 별도입니다. 자산별 승인 상태를 확인하세요.</p></div>
+      <nav aria-label="에셋 이용 안내">
+        <a href="../../docs/asset-usage.md">사용 안내</a>
+        <a href="../../docs/asset-policy.md">사용 정책</a>
+        <a href="../../assets-manifest.json">Manifest JSON</a>
+      </nav>
+    </div>
+  </footer>
+  <!-- site-footer:end -->
 </body>
 </html>
